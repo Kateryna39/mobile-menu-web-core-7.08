@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: "TT Lakes";
+  src: url("./TTLakes/TTLakes-Regular.woff") format("woff");
+}
+body {
+  font-family: "TT Lakes", sans-serif;
+  width: 320px;
+}
+.mobileheader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  height: 116px;
+  width: 320px;
+}
+.ic {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+.ic {
+  display: flex;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+}
+.ic:hover {
+  opacity: 0.8;
+  visibility: visible;
+  transition: 0.3s;
+}
+.searchlogo {
+  margin-left: auto;
+}
