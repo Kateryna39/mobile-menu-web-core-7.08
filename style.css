@@ -11,6 +11,7 @@
 body {
   font-family: "TT Lakes", sans-serif;
   width: 320px;
+  height: 1024px;
 }
 .mobileheader {
   display: flex;
@@ -18,9 +19,10 @@ body {
   gap: 16px;
   padding: 16px;
   height: 116px;
-  width: 320px;
+  wiidth: 320px;
 }
-.ic {
+.back,
+.search {
   border: none;
   background: none;
   padding: 0;
@@ -37,6 +39,43 @@ body {
   visibility: visible;
   transition: 0.3s;
 }
-.searchlogo {
+.search {
   margin-left: auto;
+}
+.navigation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.navigation__button {
+  width: auto;
+  height: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.2px;
+  color: #1b1c21;
+  text-align: left;
+  padding-left: 24px;
+  position: relative;
+}
+.navigation__button:focus {
+  color: #7e7e82;
+}
+
+.navigation__button:focus::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -4px;
+  width: 4px;
+  height: 32px;
+  background-color: #41f6d7;
+  border-radius: 0 4px 4px 0;
 }
